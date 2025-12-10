@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Penggunaan JavaScript</title>
+</head>
+<body>
+    <h2>5 Contoh Penggunaan Dasar JavaScript</h2>
+    <div id="output"></div>
+
+    <script>
+        const contoh = [
+            {
+                judul: "1. Menampilkan Pesan ke Pengguna (Alert)",
+                penjelasan: "JavaScript dapat menampilkan pesan pop-up kepada pengguna.",
+                kode: `alert('Halo, ini contoh alert!');`
+            },
+            {
+                judul: "2. Mengubah Isi Teks HTML",
+                penjelasan: "JavaScript bisa mengubah konten elemen HTML secara dinamis.",
+                kode: `document.getElementById("output").innerHTML = "Teks berubah oleh JavaScript";`
+            },
+            {
+                judul: "3. Mengubah Warna Background",
+                penjelasan: "JavaScript dapat mengubah tampilan/style halaman.",
+                kode: `document.body.style.backgroundColor = "lightblue";`
+            },
+            {
+                judul: "4. Menghitung Operasi Matematika",
+                penjelasan: "Bisa digunakan untuk perhitungan otomatis seperti kalkulator.",
+                kode: `let hasil = 5 + 3; console.log(hasil);`
+            },
+            {
+                judul: "5. Event Klik Tombol",
+                penjelasan: "Menjalankan fungsi ketika tombol diklik.",
+                kode: `<button onclick="alert('Tombol diklik!')">Klik Aku</button>`
+            }
+        ];
+
+        let html = "";
+        contoh.forEach(c => {
+            html += `
+                <h3>${c.judul}</h3>
+                <p>${c.penjelasan}</p>
+                <pre style="background:#f0f0f0; padding:10px;">${c.kode}</pre>
+                <hr>
+            `;
+        });
+
+        document.getElementById("output").innerHTML = html;
+    </script>
+
+</body>
+</html>
